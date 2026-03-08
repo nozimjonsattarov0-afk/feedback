@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>savol javob.uz</title>
+</head>
+<body>
+<h1>{{post.title}}</h1>
+<p>{{post.content}}</p>
+<p>{{post.created_at}}</p>
+<p>{{post.updated_at}}</p>
+<p>{{post.created_by.get_full_name}}</p>
+
+
+<a href="{% url 'home' %}">Orqaga qaytish</a>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Savol-Javob.uz</title>
+</head>
+<body>
+
+    <h1>Savol Yo'llash</h1>
+
+
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Xabarni yuborish</button>
+        </form>
+        <p>Hozircha hech qanday savol yo'q. Birinchi bo'lib savol yo'llang!</p>
+
+</body>
+</html>

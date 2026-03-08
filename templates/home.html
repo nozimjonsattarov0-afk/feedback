@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<p>Bu yerda hamma postlar korinadi</p>
+
+{% for post in post %}
+
+<a href="{% url 'post_list' post.slug %}">{{post.title}}</a><br>
+
+{% empty %}
+<p>Hali post yozilmagan </p>
+
+{% endfor %}
+
+</body>
+</html>
